@@ -1,0 +1,1 @@
+Documentation for the Ruby code is created via YARD and can be found at https://tristanbomb.github.io/shadow-state/doc/.
